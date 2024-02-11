@@ -1,1 +1,3 @@
-Welcome to the qa_guru_knowledge-base wiki!
+Переделки, черновики и эскизы, свои конспекты.
+
+Черновики и эскизы:
