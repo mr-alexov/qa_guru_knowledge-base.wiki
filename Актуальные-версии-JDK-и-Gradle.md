@@ -12,6 +12,6 @@
 
 [IBM Semeru Runtimes](https://developer.ibm.com/languages/java/semeru-runtimes/downloads/) 
 
-[https://adoptium.net/temurin/releases/?version=17](Eclipse Temurin / OpenJDK \(Adoptium\))
+[https://adoptium.net/temurin/releases/?version=17](Eclipse Temurin / OpenJDK Adoptium)
 
 [Liberica JDK](https://bell-sw.com/pages/downloads/#jdk-17-lts)
