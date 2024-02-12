@@ -26,8 +26,8 @@ Java 17 и Java 21 -- LTS версии, но от выхода Java 21 до её
 
 [Amazon Corretto](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc)
 
-[IBM Semeru Runtimes](https://developer.ibm.com/languages/java/semeru-runtimes/downloads/) 
-
 [Eclipse Temurin / OpenJDK, Adoptium](https://adoptium.net/temurin/releases/?version=17)
 
 [Liberica JDK](https://bell-sw.com/pages/downloads/#jdk-17-lts)
+
+[IBM Semeru Runtimes](https://developer.ibm.com/languages/java/semeru-runtimes/downloads/) 
