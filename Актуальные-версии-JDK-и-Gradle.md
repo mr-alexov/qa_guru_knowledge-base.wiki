@@ -31,3 +31,7 @@ Java 17 и Java 21 -- LTS версии, но от выхода Java 21 до её
 [Liberica JDK](https://bell-sw.com/pages/downloads/#jdk-17-lts)
 
 [IBM Semeru Runtimes](https://developer.ibm.com/languages/java/semeru-runtimes/downloads/) 
+
+## Совместимость с Selenide
+
+Библиотека управления браузером Selenide -- одна из основных в нашем курсе. С версии библиотеки 7.0.0 минимальная версия Java поддерживающая Selenide -- [это Java 17](https://ru.selenide.org/2023/10/25/selenide-7.0.0/). 
